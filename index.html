@@ -4,6 +4,9 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Calculator</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
         <script src="script.js" defer></script>
     </head>
@@ -13,7 +16,7 @@
                 <input type="text" name="display" id="disbtn">
             </div>
 
-            <div class="digits">
+            <div class="butns">
                 <button class="0" value="0">0</button>
                 <button class="1" value="1">1</button>
                 <button class="2" value="2">2</button>
@@ -27,9 +30,6 @@
                 <button class="e" value="2.71828">e</button>
                 <button class="pi" value="3.1412">π</button>
                 <button class="." value=".">.</button>
-            </div>
-            
-            <div class="operators">
                 <button class ='sum' value="+">+</button>
                 <button class="difference" value="-">-</button>
                 <button class="product" value="*">x</button>
@@ -38,10 +38,8 @@
                 <button class="percent" value="%">%</button>
                 <button class="factorial" value="!">!</button>
                 <button class="calculate" value="=">=</button>
-            </div>
-
-            <div>
-                <button class="clear">clear</button>
+                <button class="clear" value="clear">clear</button>
+                <button class = 'back' value="back">back</button>
             </div>
             
         </form>
