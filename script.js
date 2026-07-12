@@ -275,13 +275,6 @@ document.addEventListener('keydown', (event) => {
                 }
             }
 
-            else if (event.key === '0' && oper === '/') {
-                inpt.value =  'Watch Out!! ';
-                num1='';
-                num2='';
-                oper='';
-            }
-
             else {
                 if (dig.includes(event.key)) {
                     num2 = event.key;
@@ -307,6 +300,23 @@ document.addEventListener('keydown', (event) => {
                 inpt.value = `${num1} ${event.key}`;
                 oper = event.key;
                 num2 = '';
+            }
+
+            else if (event.key === '.') {
+                    if (num2.includes('.')) {
+                        inpt.value = `${num1} ${oper} ${num2}`;
+                    }
+                    else {
+                        num2 = num2 + event.key;
+                        inpt.value = `${num1} ${oper} ${num2}`;
+                    }
+                }
+
+            else if (num2 === '0' && oper === '/') {
+                inpt.value =  'Watch Out!! ';
+                num1='';
+                num2='';
+                oper='';
             }
 
             else if (event.key === 'Enter' || event.key === '=') {
